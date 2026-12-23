@@ -1,0 +1,20 @@
+body { margin: 0; background: #f6f6f5; color: #191919; font: 15px/1.5 system-ui, sans-serif; }
+header { background: #fff; border-bottom: 1px solid #e2e2e2; padding: 14px 28px; display: flex; gap: 32px; align-items: baseline; flex-wrap: wrap; }
+nav { display: flex; gap: 20px; flex-wrap: wrap; }
+nav a { color: #444; text-decoration: none; padding-bottom: 2px; }
+nav a:hover { color: #000; border-bottom: 2px solid #191919; }
+main { max-width: 1180px; margin: 0 auto; padding: 24px 28px 60px; }
+h1 { font-size: 26px; margin: 0 0 6px; }
+h2 { font-size: 17px; margin: 0 0 4px; }
+section { background: #fff; border: 1px solid #e2e2e2; border-radius: 8px; padding: 18px 20px; margin-top: 18px; }
+.lede { max-width: 760px; color: #444; margin: 0; }
+.note { color: #666; margin: 0 0 8px; font-size: 14px; max-width: 820px; }
+.controls { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 18px; }
+.field label { display: block; font-size: 13px; color: #666; margin-bottom: 4px; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; margin-top: 18px; }
+.tile { background: #fff; border: 1px solid #e2e2e2; border-radius: 8px; padding: 14px 18px; }
+.tile b { display: block; font-size: 26px; font-weight: 600; }
+.tile span { color: #666; font-size: 14px; }
+.split { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 18px; }
+@media (max-width: 520px) { .split { grid-template-columns: 1fr; } }
+.finding { font-size: 16px; margin: 6px 0 0; }
